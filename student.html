@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<style>
+
+form{
+width:300px;
+padding:20px;
+border:1px solid black;
+}
+
+</style>
+
+<script>
+
+function showData(){
+
+var name=document.getElementById("name").value
+
+if(name=="")
+{
+alert("Enter Name")
+}
+else
+{
+alert("Student Name: "+name)
+}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<form>
+
+<h3>Student Form</h3>
+
+Name:
+<input type="text" id="name">
+
+<br><br>
+
+<button type="button" onclick="showData()">Submit</button>
+
+</form>
+
+</body>
+
+</html>
